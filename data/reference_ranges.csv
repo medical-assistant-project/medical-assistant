@@ -1,0 +1,10 @@
+test,aliases,unit,low,high
+WBC,white blood cells|white cell count|leukocytes|wbc count,10^9/L,4.0,11.0
+Neutrophils,absolute neutrophils|anc,10^9/L,2.0,7.5
+CRP,c-reactive protein|c reactive protein,mg/L,0,5
+Procalcitonin,pct,ng/mL,0,0.1
+Hemoglobin,hgb|hb|haemoglobin,g/dL,12.0,17.5
+Platelets,plt|platelet count,10^9/L,150,400
+Creatinine,creat,mg/dL,0.6,1.3
+Glucose,fasting glucose,mg/dL,70,100
+SpO2,oxygen saturation|o2 saturation,%,95,100

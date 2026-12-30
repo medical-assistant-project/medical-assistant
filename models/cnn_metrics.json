@@ -1,0 +1,19 @@
+{
+  "test_images": 624,
+  "f1_pneumonia": 0.8824,
+  "f1_macro": 0.7983,
+  "accuracy": 0.8333,
+  "auc": 0.9826,
+  "confusion_matrix_rows_true_cols_predicted": [
+    [
+      130,
+      104
+    ],
+    [
+      0,
+      390
+    ]
+  ],
+  "epochs": 12,
+  "best_validation_f1": 0.948
+}
