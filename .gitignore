@@ -1,0 +1,7 @@
+.env
+__pycache__/
+.cache/
+.venv/
+results/raw/
+*.npz
+.pytest_cache/
